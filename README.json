@@ -442,11 +442,11 @@
             "id": 29887499,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-29T15:19:45Z",
+            "last_commit": "2026-11-30T16:24:31Z",
             "open_issues": 5,
             "owner": "dkhamsing",
             "repo": "open-source-ios-apps",
-            "stars": 53536,
+            "stars": 53563,
             "topics": [
               "app",
               "apple",
@@ -485,10 +485,10 @@
             "language": "Ruby",
             "license": null,
             "last_commit": "2024-06-02T22:46:41Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33814,
+            "stars": 33818,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:03.920Z"
@@ -509,7 +509,7 @@
             "open_issues": 11,
             "owner": "cjwirth",
             "repo": "awesome-ios-ui",
-            "stars": 11232,
+            "stars": 11233,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:03.920Z"
@@ -530,7 +530,7 @@
             "open_issues": 0,
             "owner": "v5tech",
             "repo": "awesome-ios-animation",
-            "stars": 5479,
+            "stars": 5481,
             "topics": [
               "animations",
               "ios-animation",
@@ -580,7 +580,7 @@
             "open_issues": 1,
             "owner": "vsouza",
             "repo": "awesome-gists",
-            "stars": 771,
+            "stars": 772,
             "topics": [
               "awesome",
               "collection",
@@ -649,7 +649,7 @@
                 "language": "Ruby",
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-11T14:39:24Z",
-                "open_issues": 28,
+                "open_issues": 29,
                 "owner": "matteocrippa",
                 "repo": "awesome-swift",
                 "stars": 26408,
@@ -684,10 +684,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-04-12T14:34:57Z",
-                "open_issues": 119,
+                "open_issues": 118,
                 "owner": "Wolg",
                 "repo": "awesome-swift",
-                "stars": 5908,
+                "stars": 5909,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -707,7 +707,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:55:56.082Z",
+    "last_updated": "2026-11-30T21:24:53.793Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome watchOS frameworks, libraries, sample apps.",
